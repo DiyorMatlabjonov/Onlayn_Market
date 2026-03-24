@@ -1,0 +1,88 @@
+
+> grocery-delivery-platform@1.0.0 dev
+> concurrently -n server,client,admin -c cyan,green,magenta "npm run dev:server" "npm run dev:client" "npm run dev:admin"
+
+[server] 
+[server] > grocery-delivery-platform@1.0.0 dev:server
+[server] > npm --workspace server run dev
+[server] 
+[client] 
+[client] > grocery-delivery-platform@1.0.0 dev:client
+[client] > npm --workspace client run dev
+[client] 
+[admin] 
+[admin] > grocery-delivery-platform@1.0.0 dev:admin
+[admin] > npm --workspace admin run dev
+[admin] 
+[server] 
+[server] > server@1.0.0 dev
+[server] > nodemon src/server.js
+[server] 
+[client] 
+[client] > client@1.0.0 dev
+[client] > vite
+[client] 
+[admin] 
+[admin] > admin@1.0.0 dev
+[admin] > vite
+[admin] 
+[server] [33m[nodemon] 3.1.14[39m
+[server] [33m[nodemon] to restart at any time, enter `rs`[39m
+[server] [33m[nodemon] watching path(s): *.*[39m
+[server] [33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[server] [32m[nodemon] starting `node src/server.js`[39m
+[client] 
+[client]   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m349[22m[2m[0m ms[22m
+[client] 
+[admin] 
+[admin]   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m349[22m[2m[0m ms[22m
+[admin] 
+[admin]   [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5174[22m/[39m
+[client]   [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[server] MongoDB connected
+[server] Server started on http://localhost:5000
+[server] [0mGET /api/health [32m200[0m 2.000 ms - 15[0m
+[server] [0mGET /api/health [32m200[0m 0.250 ms - 15[0m
+[server] [0mGET /favicon.ico [33m404[0m 0.488 ms - 38[0m
+[server] [0mGET /api/auth/me [33m401[0m 3.823 ms - 27[0m
+[server] [0mGET /api/auth/me [33m401[0m 0.643 ms - 27[0m
+[server] [0mGET /api/categories [36m304[0m 25.643 ms - -[0m
+[server] [0mGET /api/categories [36m304[0m 2.306 ms - -[0m
+[server] [0mGET /api/products [36m304[0m 51.193 ms - -[0m
+[server] [0mGET /api/products [36m304[0m 3.844 ms - -[0m
+[server] [0mGET /api/products? [36m304[0m 4.760 ms - -[0m
+[server] [0mGET /api/categories [36m304[0m 3.498 ms - -[0m
+[server] [0mGET /api/products [36m304[0m 7.489 ms - -[0m
+[server] [0mGET /api/categories [36m304[0m 4.402 ms - -[0m
+[server] [0mGET /api/products [36m304[0m 6.429 ms - -[0m
+[server] [0mGET /api/products? [36m304[0m 4.387 ms - -[0m
+[server] [31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[admin] ^C
+[server] [32m[nodemon] restarting child process[39m
+[server] [32m[nodemon] starting `node src/server.js`[39m
+[admin] npm error Lifecycle script `dev` failed with error:
+[admin] npm error code 3221225786
+[admin] npm error path D:\Веб-сайт для продуктового магазина со службой доставки\admin
+[admin] npm error workspace admin@1.0.0
+[admin] npm error location D:\Веб-сайт для продуктового магазина со службой доставки\admin
+[admin] npm error command failed
+[admin] npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vite
+[admin] ^C�������� �믮������ ����⭮�� 䠩�� [Y(��)/N(���)]? 
+[server] MongoDB connected
+[server] Server started on http://localhost:5000
+[server] ^Cnpm error Lifecycle script `dev` failed with error:
+[server] npm error code 3221225786
+[server] npm error path D:\Веб-сайт для продуктового магазина со службой доставки\server
+[server] npm error workspace server@1.0.0
+[server] npm error location D:\Веб-сайт для продуктового магазина со службой доставки\server
+[server] npm error command failed
+[server] npm error command C:\WINDOWS\system32\cmd.exe /d /s /c nodemon src/server.js
+[client] ^C
+[server] ^C�������� �믮������ ����⭮�� 䠩�� [Y(��)/N(���)]? 
+[client] ^C�������� �믮������ ����⭮�� 䠩�� [Y(��)/N(���)]? 
+[admin] ^C�������� �믮������ ����⭮�� 䠩�� [Y(��)/N(���)]? 
+[admin] npm run dev:admin exited with code 3221225786
+[client] ^C
+[client] npm run dev:client exited with code 3221225786
+[server] ^C
+[server] npm run dev:server exited with code 3221225786
